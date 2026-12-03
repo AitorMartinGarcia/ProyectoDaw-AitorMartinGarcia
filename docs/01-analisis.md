@@ -16,6 +16,7 @@ Dentro del sector encontramos diferentes empresas/proyectos como:
 |Warframe market| Plataforma comunitaria orientada al comercio entre jugadores| Consulta de precios y ofertas de comercio|
 |AlecaFrame|Aplicacion independiente integrada en Overwolf| Gestion de inventario, seguimiento de fabricacion, reliquias y estadisticas|
 |Warframe Wiki | Proyecto comunitario colaborativo e independiente | Enciclopedia con información sobre armas, warframes, misiones, mods, recursos, enemigos y mecánicas del juego |
+Warframe Hub | Aplicación web independiente creada por la comunidad de jugadores | Consulta de alertas, eventos, invasiones, ciclos de mundo abierto y misiones activas en tiempo real. |
 ornanigrama:
 ```mermaid
 graph TD

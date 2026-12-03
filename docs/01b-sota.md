@@ -52,10 +52,9 @@ WFHelper: Es una aplicación independiente de código abierto que ofrece funcion
 
 Tenno Helper seguirá un modelo de servicio gratuito y sin publicidad, el objetivo principal es desarrollar una herramienta útil para los jugadores de Warframe, que integre en una sola aplicacion web varias de las caracteristicas dispersas en diferentes aplicaciones web comunitarias y oficiales ya existentes.
 
-## 4. Herramientas y tecnologías (CE 2a, 2b)
+Descarto un modelo de pago ya que cobrar por acceder a funcionalidades basadas en el contenido del juego entraria en conflicto con la prohibicion de cobrar por acceso a creaciones que utilizan su propiedad intelectual.
 
-*Para cada decisión técnica importante (lenguaje y *framework*, base de datos, despliegue, autenticación…), compara **2-3 opciones con los mismos criterios**. Marca la que eliges.*
-
+Asimismo no se ofrecen venta de funcionalidades o contenido de warframe ya que estan protegidos por derechos de autor y las reglas de contenido de terceros.
 ## 4. Herramientas y tecnologías (CE 2a, 2b)
 
 Para desarrollar Tenno Helper se compararán diferentes tecnologías y herramientas teniendo en cuenta los mismos criterios: madurez, licencia, coste, curva de aprendizaje y encaje con las necesidades del proyecto.
@@ -64,7 +63,7 @@ Para desarrollar Tenno Helper se compararán diferentes tecnologías y herramien
 
 | Decisión | Opción | Madurez | Licencia | Coste | Curva de aprendizaje | Encaje con el ciclo | Elegida |
 |---|---|---|---|---|---|---|---|
-| Frontend | HTML5, CSS3 y JavaScript nativo | Muy alta | Estándares abiertos | Gratuito | Media | Excelente para una aplicación web adaptable y dinámica | - |
+| Frontend | HTML5, CSS3 y JavaScript nativo | Muy alta | Estándares abiertos | Gratuito | Media | Excelente para una aplicación web adaptable y dinámica | x |
 | Frontend | React | Muy alta | MIT | Gratuito | Media-alta | Adecuado para interfaces complejas y reutilizables | - |
 | Frontend | Angular | Muy alta | MIT | Gratuito | Alta | Adecuado para aplicaciones grandes, pero añade complejidad | - |
 
@@ -80,7 +79,7 @@ Para desarrollar Tenno Helper se compararán diferentes tecnologías y herramien
 
 | Decisión | Opción | Madurez | Licencia | Coste | Curva de aprendizaje | Encaje con el ciclo | Elegida |
 |---|---|---|---|---|---|---|---|
-| Base de datos | MySQL | Muy alta | GPL / comercial | Gratuito en Community Edition | Media | Adecuado para gestionar usuarios, objetos, inventarios y builds | - |
+| Base de datos | MySQL | Muy alta | GPL / comercial | Gratuito en Community Edition | Media | Adecuado para gestionar usuarios, objetos, inventarios y builds | x |
 | Base de datos | PostgreSQL | Muy alta | PostgreSQL License | Gratuito | Media-alta | Excelente para consultas y relaciones complejas | - |
 | Base de datos | SQLite | Muy alta | Dominio público | Gratuito | Baja | Sencillo, pero menos adecuado para una aplicación con múltiples usuarios concurrentes | - |
 
@@ -88,7 +87,7 @@ Para desarrollar Tenno Helper se compararán diferentes tecnologías y herramien
 
 | Decisión | Opción | Madurez | Licencia | Coste | Curva de aprendizaje | Encaje con el ciclo | Elegida |
 |---|---|---|---|---|---|---|---|
-| Servidor web | Apache | Muy alta | Apache 2.0 | Gratuito | Media | Compatible con PHP y adecuado para Tenno Helper | - |
+| Servidor web | Apache | Muy alta | Apache 2.0 | Gratuito | Media | Compatible con PHP y adecuado para Tenno Helper | x |
 | Servidor web | Nginx | Muy alta | BSD-2-Clause | Gratuito | Media-alta | Buen rendimiento, aunque requiere mayor configuración | - |
 | Servidor web | Microsoft IIS | Muy alta | Propietaria | Depende de la edición | Media | Compatible con PHP, pero menos conveniente para el entorno elegido | - |
 | Entorno local | XAMPP | Muy alta | GPL y otras licencias | Gratuito | Baja | Facilita configurar Apache y PHP para las pruebas locales | - |
@@ -109,7 +108,7 @@ Para almacenar las contraseñas se utilizarán las funciones password_hash() y p
 
 | Decisión | Opción | Madurez | Licencia | Coste | Curva de aprendizaje | Encaje con el ciclo | Elegida |
 |---|---|---|---|---|---|---|---|
-| Control de versiones | Git y GitHub | Muy alta | GPL-2.0 / servicio propietario | Gratuito con limitaciones | Media | Permite controlar los cambios y almacenar el código del proyecto | - |
+| Control de versiones | Git y GitHub | Muy alta | GPL-2.0 / servicio propietario | Gratuito con limitaciones | Media | Permite controlar los cambios y almacenar el código del proyecto | x |
 | Control de versiones | GitLab | Muy alta | Servicio propietario y componentes open source | Gratuito con limitaciones | Media | Ofrece repositorios y herramientas de integración | - |
 | Control de versiones | Subversion (SVN) | Alta | Apache 2.0 | Gratuito | Media | Permite controlar versiones, aunque es menos flexible para este proyecto | - |
 
@@ -117,8 +116,12 @@ Para almacenar las contraseñas se utilizarán las funciones password_hash() y p
 
 | Área | Tecnología seleccionada | Justificación |
 |---|---|---|
-
-
+| Frontend | HTML5, CSS3 y JavaScript nativo | Permiten desarrollar una interfaz web adaptable y dinámica. |
+| Backend | | |
+| Bases de datos | MySQL | Adecuado para gestionar usuarios, objetos, inventarios y builds. |
+| Servidor web | Apache | Compatible con PHP y adecuado para Tenno Helper. |
+| Autenticación | Autenticación | |
+| Control de versiones | Git y GitHub | Permite controlar los cambios y almacenar el código del proyecto. |
 
 *Cada decisión importante se convierte en una decisión registrada en [`decisiones/`](decisiones/0000-plantilla.md).*
 
